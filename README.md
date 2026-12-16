@@ -1,4 +1,4 @@
-# hiasobi
+# Hiasobi
 
 A small web app built with Hono JSX and Vite+.
 
