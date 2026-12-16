@@ -1,0 +1,28 @@
+{
+  "name": "hiasobi",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vp dev --host",
+    "build": "vp build",
+    "preview": "vp preview --host",
+    "check": "vp check",
+    "fix": "vp check --fix",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@formisch/honox": "^0.2.0",
+    "hono": "^5.0.3",
+    "hono-client-router": "^0.1.0",
+    "hono-hot-toast": "^0.1.1",
+    "valibot": "^1.6.0"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.4000",
+    "vite-plus": "^1.11.0"
+  },
+  "overrides": {
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.4000"
+  }
+}
