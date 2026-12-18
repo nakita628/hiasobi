@@ -34,9 +34,11 @@ const nav = css`
   font-size: 0.875rem;
   line-height: 1.25rem;
   white-space: nowrap;
+  /* tighter on phones, so five links and the switch still fit on one line at 375px */
   @media (max-width: 30rem) {
-    gap: 0.625rem;
-    padding: 0.75rem 1rem;
+    gap: 0.5rem;
+    padding: 0.75rem;
+    font-size: 0.8125rem;
   }
 `;
 
@@ -79,6 +81,7 @@ export default jsxRenderer(({ children, fullBleed }) => (
         <Link to="/">Home</Link>
         <Link to="/form">フォーム</Link>
         <Link to="/takibi">焚き火</Link>
+        <Link to="/hekireki">霹靂</Link>
         <Link to="/about">About</Link>
         <span class={navEnd}>
           <ThemeSwitch />
